@@ -3,6 +3,7 @@
 
     <QuestScriptDef MayRequire="Rick.FCP.NCR">
         <defName>FCP_Quest_Legion_NCR_Informant</defName>
+        <label>NCR informant</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>200</rootMinPoints>
         <defaultChallengeRating>2</defaultChallengeRating>

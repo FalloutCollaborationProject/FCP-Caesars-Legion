@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_Legion_Rebel_Purge</defName>
+        <label>rebel purge</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>150</rootMinPoints>
         <defaultChallengeRating>2</defaultChallengeRating>

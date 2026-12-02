@@ -3,6 +3,7 @@
 
     <QuestScriptDef>
         <defName>FCP_Quest_Legion_Tribute_Collection</defName>
+        <label>tribute collection</label>
         <rootSelectionWeight>1.0</rootSelectionWeight>
         <rootMinPoints>30</rootMinPoints>
         <defaultChallengeRating>1</defaultChallengeRating>

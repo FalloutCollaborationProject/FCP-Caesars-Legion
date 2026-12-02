@@ -189,7 +189,6 @@
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Pistol</li>
             <li MayRequire="Rick.FCP.BallisticWeapons">FCP_Shotgun</li>
             <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Makeshift</li>
-            <li MayRequire="Rick.FCP.MeleeWeapons">FCP_Melee_Scrap_Machete</li>
             <li MayRequire="Rick.FCP.UnarmedWeapons">FCP_Unarmed</li>
             <li>NeolithicMeleeDecent</li>
             <li MayRequire="Rick.FCP.COA">FCP_Gamma_Gun</li>

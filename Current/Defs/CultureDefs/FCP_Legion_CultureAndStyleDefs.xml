@@ -80,7 +80,7 @@
     <StyleCategoryDef>
         <defName>FCP_Style_Legion</defName>
         <label>Legion</label>
-        <iconPath>World_Icon/Legion_Icon/FCP_Legion_Icon</iconPath>
+        <iconPath>World/FCP_LegionIcon</iconPath>
 <!--         <soundOngoingRitual>FCP_RitualSustainer_ILoveYouCalifornia</soundOngoingRitual> -->
 <!--         <ritualVisualEffectDef>Rustic</ritualVisualEffectDef> -->
         <thingDefStyles>

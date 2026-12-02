@@ -12,6 +12,7 @@
         <description>A lightweight suit of armor worn by Legion Scouts, very similar in appearance to the recruit armor. Like most Legion armor, it is made from repurposed sports equipment, consisting of a football player's protective shoulder and chest pads reinforced with additional leather padding and worn over a baseball catcher's vest. It doesn�t protect very well.</description>
         <label>Legion Explorer Armor</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>
@@ -70,6 +71,7 @@
         <description>Like most Legion armor, the recruit armor is made from repurposed sports equipment, consisting of a football player's protective shoulder and chest pads reinforced with additional leather padding and worn over a baseball catcher's vest.</description>
         <label>Legion Recruit Armor</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>
@@ -127,6 +129,7 @@
         <description>The Legion�s main fighting force, the prime legionaries have earned their right to wear better armor compared to the recruits. It�s still made with the same protective shoulder and chest pads but features additional armor bands wrapped around the upper body.</description>
         <label>Legion Prime Armor</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -186,6 +189,7 @@
         <description>Compared to regular legionaries� armor, veteran armor has additional armor pads on the lower legs, as well as several sharp nails sticking out of the shoulder pads and the leather wrappings on the right arm. It offers more protection while still being somewhat light.</description>
         <label>Legion Veteran Armor</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Advanced_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -245,6 +249,7 @@
         <description>Based on a suit of Legion veteran armor, with the addition of circular metal plates attached to the torso, as well as a banner displaying the flag of the Legion worn on the back. While it is a step up from the lower ranks� armor, it is also considerably heavier.</description>
         <label>Legion Vexillarius Armor</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Advanced_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>4</Crafting>
@@ -305,6 +310,7 @@
         <description>This armor commonly worn by Caesar�s personal guard is similar to the recruit armor, but sports additional metal bracers on the forearms, probably because of the Praetorian�s preference for punching people with their fists, as well as a short red cape and a red cowl. Despite its close resemblance, this armor protects it�s wearer a lot better than the recruit armor while weighing about the same.</description>
         <label>Legion Praetorian Armor</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Advanced_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>4</Crafting>
@@ -363,6 +369,7 @@
         <description>A heavy suit of armor worn by the Legion�s centurions, the elite of the Legion. It�s composed of a wild assortment of different armors, including pieces of combat armor, power armor leather armor and even super mutant armor. These pieces are likely taken from enemies defeated by the wearer. Despite being such a crude assortment of different armors, it offers superior protection.</description>
         <label>Legion Centurion Armor</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Advanced_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>5</Crafting>
@@ -424,6 +431,7 @@
         <description>The armor of a Legate, a close confidante of the mighty Caesar himself. A full suit of heavy gauge steel, bearing numerous scratches and dents from countless battles, and offers full body protection. It was crafted to closely resemble the armors of the ancient romans and has little to do with the repurposed sports equipment most members of the Legion wear. Unsurprisingly it provides it�s wearer with superior protection but is incredibly heavy.</description>
         <label>Legion Legate Armor</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Advanced_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>6</Crafting>
@@ -486,6 +494,7 @@
         <description>The common tunic worn by the members of Caesar�s Legion.</description>
         <label>Legion Tunic</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
         </recipeMaker>
         <graphicData>
@@ -530,6 +539,7 @@
         <description>A set of Legion plate armor, usauly made of scavenged pre-war football pads with nails added to the shoulders for extra protection.</description>
         <label>Legion Plate</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>
@@ -576,6 +586,7 @@
         <description>A lightweight leather vest used by the Legion. The base of the vest seams to be made from an old baseball umpires pads, or even some football training pads. Either way it gives the user some more protection than nothing at all.</description>
         <label>Legion Vest</label>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
         </recipeMaker>
         <graphicData>
@@ -622,6 +633,7 @@
         <label>Legion Explorers Hood</label>
         <description>A basic, lightweight helmet composed of a thick brown cloth headwrap featuring a visor to shield the wearer�s eyes from the scorching sun. Worn by the explorers, scouts in service of Caesar�s Legion</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>
@@ -673,6 +685,7 @@
         <label>Legion Recruit Decanus Helmet</label>
         <description>A pre-war football helmet adorned with feathers, worn with a red face wrap and black goggles. While it offers a decent amount of protection, its main use is to serve as a symbol of rank. The red and black feathers fastened on the helmet identify the wearer as a recruit decanus, the most junior rank of officer within Caesar�s Legion, leading a squad of inexperienced recruits.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>
@@ -724,6 +737,7 @@
         <label>Legion Recruit Helmet</label>
         <description>A brown leather cap worn with black protective goggles and the lower face is wrapped with a bandana. Not the best helmet, but it is easy to make and lightweight.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>
@@ -775,6 +789,7 @@
         <label>Legion Prime Decanus Helmet</label>
         <description>A pre-war football helmet adorned with feathers, worn with a red face wrap and black goggles. While it offers a decent amount of protection, its main use is to serve as a symbol of rank. The black feathers fastened on the helmet identify the wearer as a prime decanus, a middle rank of officer within Caesar�s Legion, leading a squad of prime legionaries.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>
@@ -826,6 +841,7 @@
         <label>Legion Prime Helmet</label>
         <description>The prime helmet is a brown cap that is equipped with black protective goggles and a red bandanna is wrapped around the lower face. It�s essentially the same helmet as the recruits� one but features a different coloured bandana to mark the different ranks.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>2</Crafting>
@@ -877,6 +893,7 @@
         <label>Legion Veteran Decanus Helmet</label>
         <description>A pre-war football helmet adorned with feathers, worn with a red face wrap and black goggles. While it offers a decent amount of protection, its main use is to serve as a symbol of rank. The red, white and black feathers fastened on the helmet identify the wearer as a veteran decanus, a higher-ranking officer within Caesar�s Legion, leading a squad of hardened veteran legionaries.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Basic_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -928,6 +945,7 @@
         <label>Legion Veteran Helmet</label>
         <description>A baseball cap with an aluminium helmet, goggles for the eyes, and a face wrap. It offers a bit more protection compared to the helmets of the Legion�s lower ranks while not weighing more.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Advanced_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>3</Crafting>
@@ -979,6 +997,7 @@
         <label>Legion Vexillarius Helmet</label>
         <description>Worn by the advance scouts of Caesar's Legion, the vexillarii, this helmet is fashioned from the pelt from the head of a coyote. It offers little protection as its main use is symbolic in nature.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Advanced_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>4</Crafting>
@@ -1033,6 +1052,7 @@
         <label>Legion Centurion Helmet</label>
         <description>A heavy helmet worn by the Legion's centurions, assembled from scavenged combat helmets and armor plating reinforced with steel. Battered and scarred from countless engagements, it marks the wearer as an officer to be obeyed - and offers real protection to go with the authority.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Advanced_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>5</Crafting>
@@ -1087,6 +1107,7 @@
         <label>Legion Legate Helmet</label>
         <description>The helmet of a legate, the highest-ranking warlords in the Legion, apart from Caesar of course. Its fashioned after the enclosed masks often worn by the cavalry of ancient Rome and sports red frills and horns to make the wearer look more intimidating.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Advanced_Equipment</researchPrerequisite>
             <skillRequirements>
                 <Crafting>5</Crafting>
@@ -1141,6 +1162,7 @@
         <label>Caesar's Robes</label>
         <description>The ornate ceremonial robes worn by Caesar himself, the supreme leader of the Legion. These magnificent red and gold robes are crafted from the finest pre-war materials and adorned with golden trim, symbolizing absolute authority over the Legion. The robes provide modest protection but their true power lies in the awe and respect they command from all who see them.</description>
         <recipeMaker>
+            <workSkill>Crafting</workSkill>
             <researchPrerequisite>FCP_Legion_Advanced_Equipment</researchPrerequisite>
             <unfinishedThingDef>UnfinishedApparel</unfinishedThingDef>
             <skillRequirements>

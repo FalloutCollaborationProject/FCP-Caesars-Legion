@@ -3,6 +3,7 @@
 
     <QuestScriptDef MayRequire="Rick.FCP.NCR">
         <defName>FCP_Quest_Legion_Champions_Challenge</defName>
+        <label>champion's challenge</label>
         <rootSelectionWeight>0.6</rootSelectionWeight>
         <rootMinPoints>350</rootMinPoints>
         <defaultChallengeRating>3</defaultChallengeRating>

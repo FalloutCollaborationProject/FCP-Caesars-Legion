@@ -7,14 +7,17 @@
     <FCP_RemoveFromPowerLineDesc>Order a colonist to remove this person from the power line.</FCP_RemoveFromPowerLineDesc>
     <FCP_SelectColonistToRemove>A colonist will be sent to remove the prisoner from the power line.</FCP_SelectColonistToRemove>
     <FCP_NoPrisoners>No prisoners available</FCP_NoPrisoners>
+    <FCP_NoTargets>No prisoners to strap</FCP_NoTargets>
     
     <!-- Power Line Messages -->
     <FCP_StrapPawn>Strap {0}</FCP_StrapPawn>
     <FCP_RemoveFromPowerLine>Remove {0} from power line</FCP_RemoveFromPowerLine>
     <FCP_PawnStrapped>{0} has been strapped to the power line.</FCP_PawnStrapped>
     <FCP_PawnRemovedFromPowerLine>{0} has been removed from the power line.</FCP_PawnRemovedFromPowerLine>
+    <FCP_StrappingResisted>{0} fought back and could not be strapped to the power line.</FCP_StrappingResisted>
     
     <!-- Inspect String -->
     <FCP_ContainedPawn>Strapped: {0}</FCP_ContainedPawn>
+    <FCP_ContainedCorpse>Corpse: {0}</FCP_ContainedCorpse>
 
 </LanguageData>
